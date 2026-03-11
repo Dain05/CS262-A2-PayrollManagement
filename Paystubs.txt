@@ -1,0 +1,10 @@
+===== PAYSTUBS =====
+Manager:
+Shanique Wisdom | ID: 201 | Salary: $115000.00
+
+Sales Representatives:
+Dain Thorpe | ID: 301 | Salary: $65000.00
+Joan Johnson-Brown | ID: 302 | Salary: $61500.00
+Pasha Pinnock | ID: 303 | Salary: $68500.00
+Dante Graham | ID: 304 | Salary: $64000.00
+Shanique Wisdom | ID: 305 | Salary: $57000.00
